@@ -13,6 +13,8 @@
   > 项目正在积极开发中
 
 ## 🔮 **日常效率**
+- [NotaDown](https://github.com/NotaDown/NotaDown) <sup><sub>↙ Web / 桌面应用 · EN / 简中 / 繁中</sub></sup> - 专注无干扰写作的 Markdown 编辑器
+  > 格式、KaTeX 数学公式、Mermaid 图表和图片在输入位置即时呈现，无需预览分栏。支持文件夹工作区与多标签、自动保存与本地版本历史、专注模式与打字机模式；离线优先，所有内容都保存在本地磁盘
 - [北京时间播报器](https://github.com/zhang-brook/time-announcer) <sup><sub>↙ Windows 应用 · 中文</sub></sup> - 到点用中文语音大声报时，省心不漏点
   > Windows 桌面小工具，到点用中文语音播报北京时间，支持整点 / 半点 / 自定义时刻与番茄钟；静音时也能自动调高音量播报后还原，带图形界面与开机自启
 - [🚧 **开发中**] [Tab Sync](https://github.com/zhang-brook/tab-sync) <sup><sub>↙ Chrome 扩展 · 中文</sub></sup> - 释放浏览器内存，重塑你的工作流

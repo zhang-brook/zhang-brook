@@ -12,6 +12,8 @@ Building useful things that solve real problems, with code + AI.
   > Currently in active development
 
 ## 🔮 **Daily Productivity**
+- [NotaDown](https://github.com/NotaDown/NotaDown) <sup><sub>↙</sub> Web & Desktop App · EN / 简中 / 繁中</sup> - *A distraction-free Markdown editor*
+  > Formatting, KaTeX math, Mermaid diagrams and images render in place while you type, with no preview pane. Folder workspaces with tabs, autosave and local version history, focus and typewriter modes. Offline-first: everything stays on your disk
 - [Time Announcer](https://github.com/zhang-brook/time-announcer) <sup><sub>↙</sub> Windows App · 中文</sup> - *Hear Beijing time spoken aloud, right on schedule*
   > A Windows desktop tool that announces Beijing time in Chinese voice at the hour, half-hour, or custom times, with a Pomodoro timer. Auto-raises volume even when muted, has a GUI and starts on boot
 - [🚧 **WIP**] [Tab Sync](https://github.com/zhang-brook/tab-sync) <sup><sub>↙</sub> Chrome Extension · 中文</sup> - *Reclaim your browser memory and organize your workflow*
